@@ -34,6 +34,8 @@ No extra package is needed.
 
 ## How to Set Up
 
+Open a Linux terminal (or WSL) before running these commands.
+
 ```bash
 git clone https://github.com/Eusha-blip/SubmitGuard-Assignment-Submission-Checker.git
 cd SubmitGuard-Assignment-Submission-Checker
